@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+/*
+ * Design tokens from the Figma file "Design system rezervime" (brand: Kurdo).
+ * The file defines no Figma variables, so these values were read off the screens.
+ */
+@theme inline {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-dm-serif), Georgia, serif;
+  --font-mono: var(--font-spline-mono), ui-monospace, monospace;
+}
+
+@theme {
+  --color-canvas: #f8f6f0;
+  --color-surface: #ffffff;
+  --color-surface-muted: #efeee7;
+  --color-line: #dddcd2;
+
+  --color-ink: #202620;
+  --color-ink-muted: #555d53;
+  --color-ink-subtle: #8b9087;
+  --color-ink-disabled: #b8b8ae;
+
+  --color-primary: #a82d22;
+  --color-primary-hover: #922519;
+  --color-primary-soft: #fbe7e0;
+  --color-on-primary-soft: #68150e;
+
+  --color-forest: #212e27;
+  --color-forest-ink: #d5e4d4;
+
+  --color-success-soft: #e5f1e8;
+  --color-on-success-soft: #183b29;
+  --color-success: #295d43;
+
+  --color-pending-soft: #ffdbca;
+  --color-on-pending-soft: #331200;
+
+  --color-danger: #ba1a1a;
+  --color-gold: #f3c477;
+
+  --shadow-card: 0 1px 2px 0 #0000000d;
+}
+
+html {
+  background: var(--color-canvas);
+  color: var(--color-ink);
+}
+
+body {
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Visible keyboard focus everywhere, in the brand color. */
+:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}

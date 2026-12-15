@@ -1,0 +1,9 @@
+# Secrets: never commit env files (anywhere in the repo), except the examples.
+.env
+.env*.local
+**/.env
+**/.env*.local
+
+# OS / editors
+.DS_Store
+Thumbs.db
