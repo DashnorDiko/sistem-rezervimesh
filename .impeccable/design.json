@@ -1,0 +1,555 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-15T11:51:42+00:00",
+  "title": "Design System: Kurdo",
+  "extensions": {
+    "colorMeta": {
+      "canvas": {
+        "role": "neutral",
+        "displayName": "Ledger Paper",
+        "canonical": "#f8f6f0",
+        "tonalRamp": [
+          "#2f2a1e",
+          "#574b29",
+          "#7a6939",
+          "#9c8849",
+          "#beac74",
+          "#d6cba8",
+          "#eae4d2",
+          "#f5f4ef"
+        ]
+      },
+      "surface": {
+        "role": "neutral",
+        "displayName": "Slip White",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "#262626",
+          "#404040",
+          "#595959",
+          "#737373",
+          "#999999",
+          "#bfbfbf",
+          "#dedede",
+          "#f2f2f2"
+        ]
+      },
+      "surface-muted": {
+        "role": "neutral",
+        "displayName": "Worn Paper",
+        "canonical": "#efeee7",
+        "tonalRamp": [
+          "#2b2a22",
+          "#4c4933",
+          "#6b6747",
+          "#8a845c",
+          "#ada885",
+          "#ccc9b3",
+          "#e4e3d7",
+          "#f4f3f1"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Ruled Line",
+        "canonical": "#dddcd2",
+        "tonalRamp": [
+          "#292923",
+          "#494737",
+          "#66634d",
+          "#838063",
+          "#a7a58b",
+          "#c8c7b6",
+          "#e2e2d9",
+          "#f3f3f1"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "#202620",
+        "tonalRamp": [
+          "#242824",
+          "#3a453a",
+          "#526152",
+          "#697d69",
+          "#90a290",
+          "#bac5ba",
+          "#dbe1db",
+          "#f2f3f2"
+        ]
+      },
+      "ink-muted": {
+        "role": "neutral",
+        "displayName": "Faded Ink",
+        "canonical": "#555d53",
+        "tonalRamp": [
+          "#252825",
+          "#3e433c",
+          "#565e54",
+          "#6f796c",
+          "#969f93",
+          "#bdc3bc",
+          "#dde0dc",
+          "#f2f3f2"
+        ]
+      },
+      "ink-subtle": {
+        "role": "neutral",
+        "displayName": "Pencil",
+        "canonical": "#8b9087",
+        "tonalRamp": [
+          "#262725",
+          "#3f423d",
+          "#595d56",
+          "#72776e",
+          "#999d95",
+          "#bfc2bd",
+          "#dedfdd",
+          "#f2f3f2"
+        ]
+      },
+      "ink-disabled": {
+        "role": "neutral",
+        "displayName": "Erased",
+        "canonical": "#b8b8ae",
+        "tonalRamp": [
+          "#282825",
+          "#44443c",
+          "#5f5f53",
+          "#7a7a6b",
+          "#a0a092",
+          "#c3c3bb",
+          "#e0e0dc",
+          "#f3f3f2"
+        ]
+      },
+      "stamp-red": {
+        "role": "primary",
+        "displayName": "Stamp Red",
+        "canonical": "#a82d22",
+        "tonalRamp": [
+          "#351a17",
+          "#6a1c15",
+          "#94281e",
+          "#bf3327",
+          "#dd6055",
+          "#ea9c95",
+          "#f4cbc8",
+          "#f7eeed"
+        ]
+      },
+      "stamp-red-hover": {
+        "role": "primary",
+        "displayName": "Stamp Red Deep",
+        "canonical": "#922519",
+        "tonalRamp": [
+          "#361916",
+          "#6d1c13",
+          "#98271a",
+          "#c43222",
+          "#e15f51",
+          "#ec9b92",
+          "#f5cbc6",
+          "#f8eeed"
+        ]
+      },
+      "stamp-red-soft": {
+        "role": "primary",
+        "displayName": "Stamp Red Wash",
+        "canonical": "#fbe7e0",
+        "tonalRamp": [
+          "#381e15",
+          "#71280f",
+          "#9e3814",
+          "#cb481a",
+          "#e8734a",
+          "#f0a88e",
+          "#f7d2c4",
+          "#f8efec"
+        ]
+      },
+      "on-stamp-red-soft": {
+        "role": "primary",
+        "displayName": "Stamp Red Ink",
+        "canonical": "#68150e",
+        "tonalRamp": [
+          "#381715",
+          "#70170f",
+          "#9d2015",
+          "#ca291b",
+          "#e7574b",
+          "#f0968f",
+          "#f7c8c5",
+          "#f8edec"
+        ]
+      },
+      "evening-green": {
+        "role": "secondary",
+        "displayName": "Evening Green",
+        "canonical": "#212e27",
+        "tonalRamp": [
+          "#222a26",
+          "#354a3f",
+          "#4b6858",
+          "#608671",
+          "#88aa98",
+          "#b5cabe",
+          "#d8e3dd",
+          "#f1f4f2"
+        ]
+      },
+      "evening-green-ink": {
+        "role": "secondary",
+        "displayName": "Evening Green Ink",
+        "canonical": "#d5e4d4",
+        "tonalRamp": [
+          "#222b21",
+          "#334e31",
+          "#476e45",
+          "#5c8d59",
+          "#85b082",
+          "#b2ceb1",
+          "#d7e5d6",
+          "#f1f4f1"
+        ]
+      },
+      "confirmed-soft": {
+        "role": "status",
+        "displayName": "Confirmed",
+        "canonical": "#e5f1e8",
+        "tonalRamp": [
+          "#1f2d23",
+          "#2d5336",
+          "#3e744c",
+          "#509562",
+          "#7ab88a",
+          "#acd2b6",
+          "#d4e8d9",
+          "#f0f5f1"
+        ]
+      },
+      "on-confirmed-soft": {
+        "role": "status",
+        "displayName": "Confirmed Ink",
+        "canonical": "#183b29",
+        "tonalRamp": [
+          "#1d3026",
+          "#255b3f",
+          "#347f58",
+          "#42a371",
+          "#6ec498",
+          "#a4dabe",
+          "#d0ecdd",
+          "#eff5f2"
+        ]
+      },
+      "confirmed-text": {
+        "role": "status",
+        "displayName": "Available Green",
+        "canonical": "#295d43",
+        "tonalRamp": [
+          "#1d2f26",
+          "#275840",
+          "#377c59",
+          "#469f73",
+          "#71c199",
+          "#a7d8bf",
+          "#d1ebde",
+          "#eff5f2"
+        ]
+      },
+      "pending-soft": {
+        "role": "status",
+        "displayName": "Pending",
+        "canonical": "#ffdbca",
+        "tonalRamp": [
+          "#3d1e0f",
+          "#802900",
+          "#b23900",
+          "#e64a00",
+          "#ff7433",
+          "#ffa880",
+          "#ffd2bd",
+          "#faf0eb"
+        ]
+      },
+      "on-pending-soft": {
+        "role": "status",
+        "displayName": "Pending Ink",
+        "canonical": "#331200",
+        "tonalRamp": [
+          "#3d1f0f",
+          "#802d00",
+          "#b23f00",
+          "#e65100",
+          "#ff7b33",
+          "#ffac80",
+          "#ffd4bd",
+          "#faf0eb"
+        ]
+      },
+      "danger": {
+        "role": "status",
+        "displayName": "Danger",
+        "canonical": "#ba1a1a",
+        "tonalRamp": [
+          "#381515",
+          "#701010",
+          "#9d1616",
+          "#c91c1c",
+          "#e64c4c",
+          "#ef8f8f",
+          "#f7c5c5",
+          "#f8ecec"
+        ]
+      },
+      "rating-gold": {
+        "role": "status",
+        "displayName": "Rating Gold",
+        "canonical": "#f3c477",
+        "tonalRamp": [
+          "#392b13",
+          "#754d0a",
+          "#a46b0e",
+          "#d38a13",
+          "#eeae44",
+          "#f5cc8a",
+          "#fae5c2",
+          "#f9f4ec"
+        ]
+      },
+      "ink-placeholder": {
+        "role": "neutral",
+        "displayName": "Graphite",
+        "canonical": "#6b7068",
+        "tonalRamp": [
+          "#262725",
+          "#3f423d",
+          "#585d56",
+          "#72776e",
+          "#989d95",
+          "#bfc2bd",
+          "#dedfdd",
+          "#f2f3f2"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "The home welcome line only."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Page titles, the business name and confirmation headlines."
+      },
+      "section": {
+        "displayName": "Section",
+        "purpose": "Section and booking-step headings."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Card titles: business, service and customer names."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Descriptions, addresses and supporting lines."
+      },
+      "body-lg": {
+        "displayName": "Body Large",
+        "purpose": "Hero intro and form inputs."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Buttons, navigation, category pills and tabs."
+      },
+      "label-sm": {
+        "displayName": "Small Label",
+        "purpose": "Chips, table headers and small buttons."
+      },
+      "caption": {
+        "displayName": "Caption",
+        "purpose": "Card footnotes and service details."
+      },
+      "overline": {
+        "displayName": "Overline",
+        "purpose": "Summary field labels, weekday names and tab-bar labels."
+      },
+      "figure": {
+        "displayName": "Figure",
+        "purpose": "Times, prices, phone numbers and booking codes."
+      },
+      "figure-lg": {
+        "displayName": "Large Figure",
+        "purpose": "Day numbers in the date picker and the people counter."
+      }
+    },
+    "shadows": [
+      {
+        "name": "contact",
+        "value": "0 1px 2px 0 #0000000d",
+        "purpose": "Cards and panels only; the single shadow in the system."
+      }
+    ],
+    "motion": [
+      {
+        "name": "color-transition",
+        "value": "150ms cubic-bezier(0.4, 0, 0.2, 1)",
+        "purpose": "Hover and selection color changes on buttons, pills, slots and fields. Kept under reduced motion: it moves nothing."
+      },
+      {
+        "name": "step-scroll",
+        "value": "smooth scroll to top on booking step change; instant under prefers-reduced-motion",
+        "purpose": "Keeps the new step heading in view."
+      },
+      {
+        "name": "skeleton-pulse",
+        "value": "Tailwind pulse (2s opacity loop), motion-safe only",
+        "purpose": "Loading placeholders; static under prefers-reduced-motion."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "md",
+        "value": "768px"
+      },
+      {
+        "name": "lg",
+        "value": "1024px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The one action per decision: Rezervo, Vazhdo, Konfirmo.",
+      "html": "<button class=\"ds-btn-primary\">Rezervo</button>",
+      "css": ".ds-btn-primary{display:inline-flex;align-items:center;justify-content:center;gap:4px;min-height:44px;padding:0 24px;border-radius:8px;font:600 14px/19px Inter, ui-sans-serif, system-ui, sans-serif;letter-spacing:0.1px;cursor:pointer;transition:background-color .15s,color .15s;background:#a82d22;color:#fff;border:none} .ds-btn-primary:hover{background:#922519} .ds-btn-primary:active{background:#68150e} .ds-btn-primary:focus-visible{outline:2px solid #a82d22;outline-offset:2px}"
+    },
+    {
+      "name": "Outline Button",
+      "kind": "button",
+      "refersTo": "button-outline",
+      "description": "Secondary moves such as Mbrapa and Shto në kalendar.",
+      "html": "<button class=\"ds-btn-outline\">Mbrapa</button>",
+      "css": ".ds-btn-outline{display:inline-flex;align-items:center;justify-content:center;gap:4px;min-height:44px;padding:0 24px;border-radius:8px;font:600 14px/19px Inter, ui-sans-serif, system-ui, sans-serif;letter-spacing:0.1px;cursor:pointer;transition:background-color .15s,color .15s;background:#fff;color:#202620;border:1px solid #dddcd2} .ds-btn-outline:hover{background:#efeee7} .ds-btn-outline:active{background:#dddcd2} .ds-btn-outline:focus-visible{outline:2px solid #a82d22;outline-offset:2px}"
+    },
+    {
+      "name": "Danger Ghost Button",
+      "kind": "button",
+      "refersTo": "button-danger-ghost",
+      "description": "Cancel actions; always confirmed once more before acting.",
+      "html": "<button class=\"ds-btn-danger\">Anulo</button>",
+      "css": ".ds-btn-danger{display:inline-flex;align-items:center;min-height:40px;padding:0 12px;border-radius:8px;border:none;background:transparent;color:#ba1a1a;font:600 12px/16px Inter, ui-sans-serif, system-ui, sans-serif;letter-spacing:0.2px;cursor:pointer} .ds-btn-danger:hover{background:rgba(186,26,26,.05)} .ds-btn-danger:active{background:rgba(186,26,26,.1)} .ds-btn-danger:focus-visible{outline:2px solid #a82d22;outline-offset:2px}"
+    },
+    {
+      "name": "Category Pills",
+      "kind": "chip",
+      "refersTo": "category-pill",
+      "description": "Filter the business list by category; selected fills Stamp Red.",
+      "html": "<div class=\"ds-pills\"><button class=\"ds-pill ds-pill--on\" aria-pressed=\"true\">Të gjitha</button><button class=\"ds-pill\" aria-pressed=\"false\">Restorant</button><button class=\"ds-pill\" aria-pressed=\"false\">Berber</button></div>",
+      "css": ".ds-pills{display:flex;gap:8px;flex-wrap:wrap} .ds-pill{min-height:44px;padding:0 24px;border-radius:999px;border:1px solid #dddcd2;background:#fff;color:#202620;font:600 14px/19px Inter, ui-sans-serif, system-ui, sans-serif;letter-spacing:0.1px;cursor:pointer} .ds-pill:hover{background:#efeee7} .ds-pill:active{background:#dddcd2} .ds-pill:focus-visible{outline:2px solid #a82d22;outline-offset:2px} .ds-pill--on,.ds-pill--on:hover{background:#a82d22;border-color:#a82d22;color:#fff}"
+    },
+    {
+      "name": "Status Chips",
+      "kind": "chip",
+      "refersTo": "chip-confirmed",
+      "description": "Booking status in words and color: confirmed, pending.",
+      "html": "<div class=\"ds-chips\"><span class=\"ds-chip ds-chip--ok\">E konfirmuar</span><span class=\"ds-chip ds-chip--wait\">Në pritje</span></div>",
+      "css": ".ds-chips{display:flex;gap:8px} .ds-chip{display:inline-flex;align-items:center;padding:4px 12px;border-radius:999px;font:600 12px/16px Inter, ui-sans-serif, system-ui, sans-serif;letter-spacing:0.2px} .ds-chip--ok{background:#e5f1e8;color:#183b29} .ds-chip--wait{background:#ffdbca;color:#331200}"
+    },
+    {
+      "name": "Business Card",
+      "kind": "card",
+      "refersTo": "card",
+      "description": "Photo, name, area, rating, availability note and Rezervo.",
+      "html": "<article class=\"ds-card\"><div class=\"ds-card__photo\"></div><div class=\"ds-card__body\"><div class=\"ds-card__head\"><div><h3 class=\"ds-card__title\">Restorant Dielli</h3><p class=\"ds-card__meta\">Blloku, Tiranë · Kuzhinë mesdhetare</p></div><span class=\"ds-rating\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" aria-hidden=\"true\"><path d=\"M3.88333 14L4.96667 9.31667L1.33333 6.16667L6.13333 5.75L8 1.33333L9.86667 5.75L14.6667 6.16667L11.0333 9.31667L12.1167 14L8 11.5167L3.88333 14Z\" fill=\"#f3c477\"/></svg>4.8</span></div><div class=\"ds-card__foot\"><span class=\"ds-card__note\">Orari i lirë: 18:30</span><button class=\"ds-card__cta\">Rezervo</button></div></div></article>",
+      "css": ".ds-card{max-width:360px;background:#fff;border:1px solid #dddcd2;border-radius:12px;overflow:hidden;box-shadow:0 1px 2px 0 #0000000d;font-family:Inter, ui-sans-serif, system-ui, sans-serif;color:#202620} .ds-card__photo{height:160px;background:#efeee7} .ds-card__body{padding:24px;display:flex;flex-direction:column;gap:12px} .ds-card__head{display:flex;justify-content:space-between;gap:12px;align-items:flex-start} .ds-card__title{margin:0;font:600 17px/23px Inter, ui-sans-serif, system-ui, sans-serif} .ds-card__meta{margin:0;font:400 14px/21px Inter, ui-sans-serif, system-ui, sans-serif;color:#555d53} .ds-rating{display:inline-flex;gap:4px;align-items:center;padding:4px 12px;border-radius:999px;background:#e5f1e8;color:#183b29;font:600 12px/16px 'Spline Sans Mono', ui-monospace, monospace} .ds-card__foot{display:flex;justify-content:space-between;align-items:center;border-top:1px solid #dddcd2;padding-top:13px} .ds-card__note{font:500 12px/17px Inter, ui-sans-serif, system-ui, sans-serif;color:#295d43} .ds-card__cta{min-height:44px;padding:0 24px;border:none;border-radius:8px;background:#a82d22;color:#fff;font:600 14px/19px Inter, ui-sans-serif, system-ui, sans-serif;cursor:pointer} .ds-card__cta:hover{background:#922519} .ds-card__cta:active{background:#68150e} .ds-card__cta:focus-visible{outline:2px solid #a82d22;outline-offset:2px}"
+    },
+    {
+      "name": "Text Input",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Form field with label, focus in Stamp Red and an error state.",
+      "html": "<label class=\"ds-field\"><span class=\"ds-field__label\">Emri dhe mbiemri</span><input class=\"ds-input\" placeholder=\"p.sh. Arben Krasniqi\"></label>",
+      "css": ".ds-field{display:flex;flex-direction:column;gap:6px;max-width:360px;font-family:Inter, ui-sans-serif, system-ui, sans-serif} .ds-field__label{font:600 14px/19px Inter, ui-sans-serif, system-ui, sans-serif;letter-spacing:0.1px;color:#202620} .ds-input{height:48px;padding:0 16px;border:1px solid #8b9087;border-radius:8px;background:#fff;color:#202620;font:400 16px/24px Inter, ui-sans-serif, system-ui, sans-serif;transition:border-color .15s} .ds-input::placeholder{color:#6b7068} .ds-input:hover{border-color:#555d53} .ds-input:focus-visible,.ds-input:focus{outline:none;border-color:#a82d22;box-shadow:inset 0 0 0 1px #a82d22} .ds-input:active{border-color:#a82d22} .ds-input[aria-invalid=true]{border-color:#ba1a1a}"
+    },
+    {
+      "name": "Time Slots",
+      "kind": "custom",
+      "refersTo": "time-slot",
+      "description": "Signature picker: free, selected and taken start times in the figure face.",
+      "html": "<div class=\"ds-slots\"><button class=\"ds-slot\">17:30</button><button class=\"ds-slot ds-slot--on\" aria-pressed=\"true\">18:30</button><button class=\"ds-slot\" disabled>19:00</button><button class=\"ds-slot\">19:30</button></div>",
+      "css": ".ds-slots{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;max-width:480px} .ds-slot{min-height:44px;border:1px solid #dddcd2;border-radius:8px;background:#fff;color:#202620;font:500 13px/18px 'Spline Sans Mono', ui-monospace, monospace;cursor:pointer} .ds-slot:hover{border-color:#8b9087} .ds-slot:active{background:#efeee7} .ds-slot:focus-visible{outline:2px solid #a82d22;outline-offset:2px} .ds-slot--on,.ds-slot--on:hover{background:#a82d22;border:2px solid #a82d22;color:#fff} .ds-slot:disabled{background:#efeee7;color:#8b9087;text-decoration:line-through;cursor:not-allowed}"
+    },
+    {
+      "name": "Evening Panel",
+      "kind": "custom",
+      "refersTo": "evening-panel",
+      "description": "The single dark moment per screen: welcome, confirmation, today's list.",
+      "html": "<section class=\"ds-evening\"><h2 class=\"ds-evening__title\">U rezervua!</h2><p class=\"ds-evening__text\">Rezervimi juaj u konfirmua me SMS te <span class=\"ds-evening__fig\">+355 69 204 5123</span>.</p></section>",
+      "css": ".ds-evening{max-width:440px;padding:32px;border-radius:16px;background:#212e27;box-shadow:0 1px 2px 0 #0000000d;text-align:center} .ds-evening__title{margin:0 0 8px;font:400 32px/38px 'DM Serif Display',Georgia,serif;letter-spacing:-0.25px;color:#fff} .ds-evening__text{margin:0;font:400 14px/21px Inter, ui-sans-serif, system-ui, sans-serif;color:#d5e4d4} .ds-evening__fig{font-family:'Spline Sans Mono', ui-monospace, monospace;font-weight:500}"
+    },
+    {
+      "name": "Bottom Tab Bar",
+      "kind": "nav",
+      "description": "Phone navigation: three equal tabs, active in Stamp Red.",
+      "html": "<nav class=\"ds-tabs\"><a class=\"ds-tab ds-tab--on\" href=\"#\" aria-current=\"page\">Zbuloni</a><a class=\"ds-tab\" href=\"#\">Rezervimet</a><a class=\"ds-tab\" href=\"#\">Stafi</a></nav>",
+      "css": ".ds-tabs{display:flex;gap:4px;max-width:390px;padding:5px 12px 4px;background:#fff;border-top:1px solid #dddcd2} .ds-tab{flex:1;min-height:48px;display:flex;align-items:center;justify-content:center;border-radius:8px;color:#555d53;text-decoration:none;font:700 11px/14px Inter, ui-sans-serif, system-ui, sans-serif;letter-spacing:0.3px} .ds-tab:hover{color:#202620} .ds-tab:active{background:#efeee7} .ds-tab:focus-visible{outline:2px solid #a82d22;outline-offset:2px} .ds-tab--on,.ds-tab--on:hover{color:#a82d22}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Neighborhood Ledger",
+    "overview": "Kurdo looks like the reservation book a good local place keeps behind the counter: warm off-white paper, dark green-black ink, ruled lines between entries, and one red stamp that marks the thing to do. The work is practical before it is pretty. A customer on a phone in Tirana should feel they are writing their name into a trusted book, not signing up for a platform.\n\nThe paper (canvas `#f8f6f0`) carries everything, and white cards sit on it like slips tucked into the ledger, separated by hairline rules (`#dddcd2`) rather than shadows. Type does the rest: a warm serif (DM Serif Display) for the few headings that set the mood, a plain sans (Inter) for everything you read and tap, and a monospace (Spline Sans Mono) for the figures you check: times, dates, prices and booking codes, the way a ledger keeps its columns. Deep evening green appears in a single panel per screen, the \"tonight\" moment: the welcome on the home page, the confirmation, today's list for staff.\n\nKurdo rejects three looks. It is not a generic SaaS dashboard (no blue-purple gradients, glassy cards or heavy shadows), not a bank or government site (no cold grey, dense, bureaucratic forms), and not a luxury hotel booking site (no gold and black, no serif everywhere, nothing that makes a local barber feel exclusive).",
+    "keyCharacteristics": [
+      "Warm paper canvas with white cards and hairline rules; flat, not lifted.",
+      "One red, used only to mark the action.",
+      "Serif for mood, sans for reading, mono for figures.",
+      "One evening-green panel per screen, at most.",
+      "Albanian-first content with dates (15.12.2026), 24-hour times and lekë (3.200 L) set in the figure face."
+    ],
+    "rules": [
+      {
+        "name": "The One Stamp Rule",
+        "body": "Stamp Red marks what the person can do next and nothing else: buttons, the current selection, the active tab, the focus ring. The red logo mark is the only non-action exception. Prices, times and free text are never red.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Evening Rule",
+        "body": "At most one Evening Green panel per screen. It marks the moment that matters (welcome, \"U rezervua!\", \"Sot\") and loses meaning if repeated.",
+        "section": "colors"
+      },
+      {
+        "name": "The Ledger Column Rule",
+        "body": "Any value a person checks or compares (time, date, price, phone, booking code, count) is set in the figure face. Words stay in Inter.",
+        "section": "typography"
+      },
+      {
+        "name": "The Hairline Rule",
+        "body": "Separate things with a 1px Ruled Line border or a change from paper to slip. If a shadow is needed to tell two surfaces apart, the layout is wrong.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** keep Stamp Red (#a82d22) for actions and the current selection only.",
+      "**Do** set every time, date, price, phone number and booking code in Spline Sans Mono.",
+      "**Do** separate surfaces with 1px Ruled Line (#dddcd2) borders and the paper-to-slip change; give text fields a Pencil (#8b9087) edge.",
+      "**Do** keep touch targets at least 44px tall and test every screen at 390px wide first.",
+      "**Do** write dates as 15.12.2026, times as 18:30 and money as 3.200 L.",
+      "**Do** show the booking status in words and color together (\"E konfirmuar\", \"Në pritje\"), never color alone.",
+      "**Do** give every movement a reduced-motion path: when \"reduce motion\" is on, scrolls jump instead of gliding and loading placeholders hold still; color changes on hover and selection stay."
+    ],
+    "donts": [
+      "**Don't** color prices, times or decorative text in Stamp Red.",
+      "**Don't** use more than one Evening Green panel on a screen.",
+      "**Don't** add shadows beyond the Contact shadow (`0 1px 2px 0 #0000000d`).",
+      "**Don't** drift toward a generic SaaS dashboard: no blue-purple gradients, glassy cards or heavy shadows.",
+      "**Don't** drift toward a bank or government site: no cold grey, dense, bureaucratic forms.",
+      "**Don't** drift toward luxury hotel booking: no gold and black, and no serif beyond headings.",
+      "**Don't** use DM Serif Display for body text, buttons or labels."
+    ]
+  }
+}

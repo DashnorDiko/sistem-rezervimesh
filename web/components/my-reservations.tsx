@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { use, useMemo, useState } from "react";
+import { use, useMemo, useRef, useState, type KeyboardEvent } from "react";
 import { browser } from "react-dom";
 import { nowInTirana, personsLabel } from "@/lib/booking";
 import { getBusiness, getService } from "@/lib/demo-data";
@@ -12,6 +12,11 @@ import { buttonClass, Icon, StatusChip } from "./ui";
 // Figma: "Rezervimet e mia (Desktop)" / "(Mobile)".
 
 type Tab = "ardhshme" | "kaluara";
+
+const TABS: { id: Tab; label: string }[] = [
+  { id: "ardhshme", label: "Të ardhshme" },
+  { id: "kaluara", label: "Të kaluara" },
+];
 
 function isUpcoming(r: Reservation, now: { date: string; time: string }) {
   if (r.status === "anuluar" || r.status === "mberriti") return false;
@@ -24,6 +29,25 @@ export function MyReservations() {
   const now = useMemo(() => nowInTirana(new Date()), []);
   const all = useReservations(now.date);
   const [tab, setTab] = useState<Tab>("ardhshme");
+  const tabRefs = useRef<Record<Tab, HTMLButtonElement | null>>({ ardhshme: null, kaluara: null });
+
+  // Tabs keyboard pattern: one Tab stop for the group, arrows move between
+  // tabs (wrapping), Home and End jump to the ends. The list is already
+  // rendered, so moving also selects.
+  function onTabKeyDown(e: KeyboardEvent<HTMLButtonElement>) {
+    const i = TABS.findIndex((t) => t.id === tab);
+    const next =
+      e.key === "ArrowRight" ? (i + 1) % TABS.length
+      : e.key === "ArrowLeft" ? (i - 1 + TABS.length) % TABS.length
+      : e.key === "Home" ? 0
+      : e.key === "End" ? TABS.length - 1
+      : null;
+    if (next === null) return;
+    e.preventDefault();
+    const id = TABS[next].id;
+    setTab(id);
+    tabRefs.current[id]?.focus();
+  }
 
   const mine = all.filter((r) => r.mine);
   const upcoming = mine
@@ -41,16 +65,25 @@ export function MyReservations() {
           Rezervimet e mia
         </h1>
         <div role="tablist" aria-label="Statusi i rezervimeve" className="flex rounded-xl border border-line bg-surface-muted p-[5px]">
-          <TabButton selected={tab === "ardhshme"} onClick={() => setTab("ardhshme")} controls="lista">
-            Të ardhshme
-          </TabButton>
-          <TabButton selected={tab === "kaluara"} onClick={() => setTab("kaluara")} controls="lista">
-            Të kaluara
-          </TabButton>
+          {TABS.map((t) => (
+            <TabButton
+              key={t.id}
+              id={`tab-${t.id}`}
+              ref={(el) => {
+                tabRefs.current[t.id] = el;
+              }}
+              selected={tab === t.id}
+              onClick={() => setTab(t.id)}
+              onKeyDown={onTabKeyDown}
+              controls="lista"
+            >
+              {t.label}
+            </TabButton>
+          ))}
         </div>
       </div>
 
-      <section id="lista" role="tabpanel" aria-label={tab === "ardhshme" ? "Të ardhshme" : "Të kaluara"}>
+      <section id="lista" role="tabpanel" aria-labelledby={`tab-${tab}`} tabIndex={0} className="rounded-xl">
         {shown.length > 0 ? (
           <ul className="grid gap-4 md:grid-cols-2 md:gap-6">
             {shown.map((r) => (
@@ -77,23 +110,33 @@ export function MyReservations() {
 }
 
 function TabButton({
+  id,
+  ref,
   selected,
   onClick,
+  onKeyDown,
   controls,
   children,
 }: {
+  id: string;
+  ref: React.Ref<HTMLButtonElement>;
   selected: boolean;
   onClick: () => void;
+  onKeyDown: (e: KeyboardEvent<HTMLButtonElement>) => void;
   controls: string;
   children: React.ReactNode;
 }) {
   return (
     <button
+      ref={ref}
+      id={id}
       type="button"
       role="tab"
       aria-selected={selected}
       aria-controls={controls}
+      tabIndex={selected ? 0 : -1}
       onClick={onClick}
+      onKeyDown={onKeyDown}
       className={`min-h-10 flex-1 rounded-lg px-6 text-sm leading-[19px] font-semibold tracking-[0.1px] md:flex-none ${
         selected ? "bg-surface text-ink shadow-card" : "text-ink-muted hover:text-ink"
       }`}

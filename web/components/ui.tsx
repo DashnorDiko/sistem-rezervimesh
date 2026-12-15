@@ -42,6 +42,20 @@ const SIZES: Record<Size, string> = {
   lg: "min-h-12 px-6 text-sm tracking-[0.1px]",
 };
 
+/**
+ * The edge, text and focus treatment shared by every text field. The resting
+ * border reaches 3:1 against white; focus thickens it to a 2px Stamp Red edge
+ * without shifting layout. Size and corners stay with the caller.
+ */
+export function fieldClass(invalid = false, extra = "") {
+  return [
+    "w-full border bg-surface text-base text-ink transition-colors placeholder:text-ink-placeholder",
+    "focus:border-primary focus:shadow-[inset_0_0_0_1px_var(--color-primary)] focus:outline-none",
+    invalid ? "border-danger" : "border-ink-subtle hover:border-ink-muted",
+    extra,
+  ].join(" ");
+}
+
 /** Class names for a button or a link styled as one. */
 export function buttonClass(variant: Variant = "primary", size: Size = "md", extra = "") {
   return [
@@ -116,7 +130,7 @@ export function Logo({ size = 36, subtitle }: { size?: number; subtitle?: string
       <span className="flex flex-col gap-1">
         <span className="font-display text-xl leading-5 tracking-[-0.1px] text-ink">Kurdo</span>
         {subtitle && (
-          <span className="text-[10px] leading-[14px] font-bold tracking-[0.4px] text-ink-muted">
+          <span className="text-overline text-ink-muted">
             {subtitle}
           </span>
         )}

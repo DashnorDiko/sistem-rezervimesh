@@ -89,7 +89,7 @@ function BookingSkeleton() {
           <div key={i} className="h-2 flex-1 rounded-full bg-line" />
         ))}
       </div>
-      <div className="h-[420px] animate-pulse rounded-2xl border border-line bg-surface lg:w-2/3" />
+      <div className="h-[420px] motion-safe:animate-pulse rounded-2xl border border-line bg-surface lg:w-2/3" />
       <span className="sr-only">Duke ngarkuar oraret…</span>
     </div>
   );

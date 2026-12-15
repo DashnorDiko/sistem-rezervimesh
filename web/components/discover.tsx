@@ -3,7 +3,7 @@
 import { useDeferredValue, useState } from "react";
 import { CATEGORIES, type Business, type Category } from "@/lib/demo-data";
 import { BusinessCard } from "./business-card";
-import { Icon } from "./ui";
+import { fieldClass, Icon } from "./ui";
 
 /** Albanian-friendly search: case-insensitive, and "e" also matches "ë", "c" matches "ç". */
 function fold(s: string) {
@@ -56,8 +56,9 @@ export function Discover({ businesses }: { businesses: Business[] }) {
             type="search"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
+            aria-label="Kërko biznese"
             placeholder="Kërko restorant ose berber"
-            className="h-[52px] w-full rounded-xl border border-line bg-surface pr-4 pl-12 text-base text-ink placeholder:text-ink-subtle focus:border-primary focus:outline-none"
+            className={fieldClass(false, "h-[52px] rounded-xl pr-4 pl-12")}
           />
         </label>
       </section>

@@ -25,7 +25,7 @@ import {
 import { getService, type Business } from "@/lib/demo-data";
 import { formatDate, formatMoney, formatPhone, normalizePhone } from "@/lib/format";
 import { addReservation, useReservations, type Reservation } from "@/lib/reservations-store";
-import { buttonClass, Icon } from "./ui";
+import { buttonClass, fieldClass, Icon } from "./ui";
 
 /*
  * Figma: "Rezervimi (Desktop)" / "(Mobile)" draws step 2 only. Steps 1, 3 and 4
@@ -117,7 +117,9 @@ export function BookingFlow({ business }: { business: Business }) {
       return;
     }
     headingRef.current?.focus();
-    window.scrollTo({ top: 0, behavior: "smooth" });
+    // Glide back to the top, or jump there when the person asked for less motion.
+    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    window.scrollTo({ top: 0, behavior: reduce ? "auto" : "smooth" });
   }, [step]);
 
   function back() {
@@ -301,7 +303,7 @@ function Progress({ step, onGoTo }: { step: Step; onGoTo: (s: Step) => void }) {
             <>
               <span className={`block h-1.5 rounded-full md:h-2 ${n <= step ? "bg-primary" : "bg-line"}`} />
               <span
-                className={`mt-1 block text-[10px] leading-[14px] font-semibold tracking-[0.2px] md:text-xs md:leading-4 ${
+                className={`mt-1 block text-overline md:text-xs md:leading-4 md:font-semibold md:tracking-[0.2px] ${
                   n <= step ? "text-ink" : "text-ink-muted"
                 }`}
               >
@@ -396,7 +398,7 @@ function StepServices({
                 <span className="text-xs leading-[17px] font-medium tracking-[0.1px] text-ink-muted">
                   {s.details}
                 </span>
-                <span className="font-mono text-[13px] leading-[18px] font-semibold text-primary">
+                <span className="font-mono text-[13px] leading-[18px] font-semibold text-ink">
                   {priceLabel(s)}
                 </span>
               </span>
@@ -414,7 +416,7 @@ function StepServices({
       </fieldset>
 
       {business.asksForPersons && (
-        <div className="flex items-center justify-between gap-4 rounded-xl border border-line bg-surface-muted p-[13px]">
+        <div className="flex items-center justify-between gap-4 rounded-xl bg-surface-muted p-3.5">
           <span className="text-sm leading-[19px] font-semibold tracking-[0.1px]" id="persons-label">
             Numri i personave
           </span>
@@ -534,7 +536,7 @@ function StepDateTime({
               }`}
             >
               <span
-                className={`text-[10px] leading-[14px] font-bold tracking-[0.4px] ${
+                className={`text-overline ${
                   selected ? "text-white" : bookable ? "text-ink-muted" : ""
                 }`}
               >
@@ -600,8 +602,6 @@ function StepDetails({
   errors: DetailsErrors;
   headingRef: React.RefObject<HTMLHeadingElement | null>;
 }) {
-  const input =
-    "h-12 w-full rounded-lg border bg-surface px-4 text-base text-ink placeholder:text-ink-subtle focus:border-primary focus:outline-none";
   return (
     <>
       <StepHeading headingRef={headingRef}>Të dhënat e tua</StepHeading>
@@ -622,7 +622,7 @@ function StepDetails({
           aria-invalid={!!errors.name}
           aria-describedby={errors.name ? "emri-gabim" : undefined}
           placeholder="p.sh. Arben Krasniqi"
-          className={`${input} ${errors.name ? "border-danger" : "border-line"}`}
+          className={fieldClass(!!errors.name, "h-12 rounded-lg px-4")}
         />
         {errors.name && (
           <p id="emri-gabim" className="text-xs font-medium text-danger">
@@ -636,7 +636,7 @@ function StepDetails({
           Numri i telefonit
         </label>
         <div className="flex">
-          <span className="flex items-center rounded-l-lg border border-r-0 border-line bg-surface-muted px-3 font-mono text-sm font-medium text-ink-muted">
+          <span className="flex items-center rounded-l-lg border border-r-0 border-ink-subtle bg-surface-muted px-3 font-mono text-sm font-medium text-ink-muted">
             +355
           </span>
           <input
@@ -650,7 +650,7 @@ function StepDetails({
             aria-invalid={!!errors.phone}
             aria-describedby={errors.phone ? "telefoni-gabim" : "telefoni-ndihme"}
             placeholder="69 123 4567"
-            className={`${input} rounded-l-none font-mono ${errors.phone ? "border-danger" : "border-line"}`}
+            className={fieldClass(!!errors.phone, "h-12 rounded-r-lg px-4 font-mono")}
           />
         </div>
         {errors.phone ? (
@@ -676,7 +676,7 @@ function StepDetails({
           value={details.notes}
           onChange={(e) => onChange({ ...details, notes: e.target.value })}
           placeholder="p.sh. karrige për fëmijë, alergji, ditëlindje"
-          className="w-full rounded-lg border border-line bg-surface px-4 py-3 text-base text-ink placeholder:text-ink-subtle focus:border-primary focus:outline-none"
+          className={fieldClass(false, "rounded-lg px-4 py-3")}
         />
       </div>
     </>
@@ -738,7 +738,7 @@ function StepReview({
 function ReviewItem({ label, mono, children }: { label: string; mono?: boolean; children: ReactNode }) {
   return (
     <div className="min-w-0">
-      <dt className="text-[10px] leading-[14px] font-bold tracking-[0.4px] text-ink-muted">{label}</dt>
+      <dt className="text-overline text-ink-muted">{label}</dt>
       <dd className={`text-sm leading-[21px] font-semibold break-words ${mono ? "font-mono text-[13px]" : ""}`}>
         {children}
       </dd>

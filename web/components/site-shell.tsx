@@ -87,7 +87,7 @@ export function BottomNav({ active }: { active: Section | null }) {
           }`}
         >
           <Icon name={item.icon} size={22} />
-          <span className="pt-0.5 text-[10px] leading-[14px] font-bold tracking-[0.4px]">
+          <span className="pt-0.5 text-overline">
             {item.short}
           </span>
         </Link>

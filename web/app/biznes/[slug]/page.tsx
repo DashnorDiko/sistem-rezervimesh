@@ -47,13 +47,13 @@ function ProfileSkeleton() {
   return (
     <div aria-busy className="grid gap-6 lg:grid-cols-12 lg:gap-8">
       <div className="flex flex-col gap-6 lg:col-span-7">
-        <div className="h-[200px] animate-pulse rounded-2xl border border-line bg-surface-muted md:h-[288px]" />
+        <div className="h-[200px] motion-safe:animate-pulse rounded-2xl border border-line bg-surface-muted md:h-[288px]" />
         <div className="h-[30px] w-2/3 rounded-lg bg-surface-muted" />
         {[0, 1, 2].map((i) => (
           <div key={i} className="h-[100px] rounded-xl border border-line bg-surface" />
         ))}
       </div>
-      <div className="hidden h-[300px] animate-pulse rounded-2xl border border-line bg-surface lg:col-span-5 lg:block" />
+      <div className="hidden h-[300px] motion-safe:animate-pulse rounded-2xl border border-line bg-surface lg:col-span-5 lg:block" />
       <span className="sr-only">Duke ngarkuar…</span>
     </div>
   );
@@ -92,7 +92,7 @@ async function BusinessProfile({ params }: Pick<PageProps<"/biznes/[slug]">, "pa
                       <p className="text-xs leading-[17px] font-medium tracking-[0.1px] text-ink-muted">
                         {s.details}
                       </p>
-                      <p className="font-mono text-[13px] leading-[18px] font-semibold text-primary">
+                      <p className="font-mono text-[13px] leading-[18px] font-semibold text-ink">
                         {priceLabel(s)}
                       </p>
                     </div>

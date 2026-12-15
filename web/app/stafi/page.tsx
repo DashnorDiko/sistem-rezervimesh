@@ -66,8 +66,8 @@ export default function StaffPage() {
           <Suspense
             fallback={
               <div aria-busy className="flex flex-col gap-8">
-                <div className="h-[90px] animate-pulse rounded-2xl bg-forest" />
-                <div className="h-[260px] animate-pulse rounded-2xl border border-line bg-surface" />
+                <div className="h-[90px] motion-safe:animate-pulse rounded-2xl bg-forest" />
+                <div className="h-[260px] motion-safe:animate-pulse rounded-2xl border border-line bg-surface" />
               </div>
             }
           >

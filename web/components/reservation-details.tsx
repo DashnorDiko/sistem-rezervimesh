@@ -109,7 +109,7 @@ export function ReservationDetails() {
         </p>
       </div>
 
-      <section className="flex flex-col gap-3 rounded-xl border border-line bg-surface-muted p-[25px]">
+      <section className="flex flex-col gap-3 rounded-xl bg-surface-muted p-6">
         <div className="flex items-center justify-between gap-3 border-b border-line pb-[13px]">
           <div className="min-w-0">
             <h2 className="text-[17px] leading-[23px] font-semibold">
@@ -138,20 +138,21 @@ export function ReservationDetails() {
           Shiko te Rezervimet e mia
         </Link>
         {canCancel && (
-          <div className="flex gap-2">
+          // Side by side when both labels fit; each takes a full row on narrow phones.
+          <div className="flex flex-wrap gap-2">
             {confirmingCancel ? (
               <>
                 <button
                   type="button"
                   onClick={() => setConfirmingCancel(false)}
-                  className={buttonClass("outline", "md", "flex-1")}
+                  className={buttonClass("outline", "md", "flex-[1_1_auto]")}
                 >
                   Jo, mbaje
                 </button>
                 <button
                   type="button"
                   onClick={() => setReservationStatus(reservation.code, "anuluar")}
-                  className={buttonClass("ghost-danger", "md", "flex-1 border border-danger/30")}
+                  className={buttonClass("ghost-danger", "md", "flex-[1_1_auto] border border-danger/30")}
                   autoFocus
                 >
                   Po, anuloje
@@ -159,14 +160,14 @@ export function ReservationDetails() {
               </>
             ) : (
               <>
-                <button type="button" onClick={addToCalendar} className={buttonClass("outline", "md", "flex-1")}>
+                <button type="button" onClick={addToCalendar} className={buttonClass("outline", "md", "flex-[1_1_auto]")}>
                   <Icon name="calendar-add" size={18} />
                   Shto në kalendar
                 </button>
                 <button
                   type="button"
                   onClick={() => setConfirmingCancel(true)}
-                  className={buttonClass("ghost-danger", "md", "flex-1")}
+                  className={buttonClass("ghost-danger", "md", "flex-[1_1_auto]")}
                 >
                   Anulo rezervimin
                 </button>
@@ -190,7 +191,7 @@ function Card({ children }: { children: React.ReactNode }) {
 function Item({ label, mono, children }: { label: string; mono?: boolean; children: React.ReactNode }) {
   return (
     <div className="min-w-0">
-      <dt className="text-[10px] leading-[14px] font-bold tracking-[0.4px] text-ink-muted">{label}</dt>
+      <dt className="text-overline text-ink-muted">{label}</dt>
       <dd className={`font-semibold ${mono ? "font-mono text-[13px] leading-[18px]" : "text-sm leading-[21px]"}`}>
         {children}
       </dd>

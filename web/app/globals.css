@@ -20,6 +20,8 @@
   --color-ink-muted: #555d53;
   --color-ink-subtle: #8b9087;
   --color-ink-disabled: #b8b8ae;
+  /* Hint text in fields: 5.1:1 on white, still lighter than labels and values. */
+  --color-ink-placeholder: #6b7068;
 
   --color-primary: #a82d22;
   --color-primary-hover: #922519;
@@ -40,6 +42,13 @@
   --color-gold: #f3c477;
 
   --shadow-card: 0 1px 2px 0 #0000000d;
+
+  /* Overline: field labels in summaries, weekday names, tab-bar labels.
+     11px is the floor for functional text on small phones. */
+  --text-overline: 11px;
+  --text-overline--line-height: 14px;
+  --text-overline--letter-spacing: 0.3px;
+  --text-overline--font-weight: 700;
 }
 
 html {
@@ -52,8 +61,25 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
-/* Visible keyboard focus everywhere, in the brand color. */
-:focus-visible {
-  outline: 2px solid var(--color-primary);
-  outline-offset: 2px;
+/* Headings break into even lines; paragraphs avoid a lone last word.
+   Browsers without support keep their default wrap. */
+h1,
+h2,
+h3 {
+  text-wrap: balance;
+}
+
+p,
+dd,
+li {
+  text-wrap: pretty;
+}
+
+/* Visible keyboard focus everywhere, in the brand color. In the base layer so
+   a component with its own focus treatment (text fields) can replace it. */
+@layer base {
+  :focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 2px;
+  }
 }

@@ -16,8 +16,8 @@ export default function MyReservationsPage() {
                 Rezervimet e mia
               </h1>
               <div aria-busy className="grid gap-4 md:grid-cols-2 md:gap-6">
-                <div className="h-[170px] animate-pulse rounded-xl border border-line bg-surface" />
-                <div className="h-[170px] animate-pulse rounded-xl border border-line bg-surface" />
+                <div className="h-[170px] motion-safe:animate-pulse rounded-xl border border-line bg-surface" />
+                <div className="h-[170px] motion-safe:animate-pulse rounded-xl border border-line bg-surface" />
               </div>
             </>
           }

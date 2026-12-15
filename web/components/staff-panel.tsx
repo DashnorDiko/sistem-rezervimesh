@@ -63,7 +63,7 @@ export function StaffToday({ business }: { business: Business }) {
               <tbody className="divide-y divide-line">
                 {rows.map((r) => (
                   <tr key={r.code} className={r.status === "anuluar" ? "opacity-60" : undefined}>
-                    <td className="px-6 py-4 font-mono text-[13px] leading-[18px] font-semibold text-primary">
+                    <td className="px-6 py-4 font-mono text-[13px] leading-[18px] font-semibold text-ink">
                       {r.time}
                     </td>
                     <td className="px-6 py-4">
@@ -104,7 +104,7 @@ export function StaffToday({ business }: { business: Business }) {
               >
                 <div className="flex items-start justify-between gap-3">
                   <div className="min-w-0">
-                    <p className="font-mono text-[15px] leading-5 font-semibold text-primary">{r.time}</p>
+                    <p className="font-mono text-[17px] leading-[23px] font-semibold text-ink">{r.time}</p>
                     <p className="text-[17px] leading-[23px] font-semibold">{r.customerName}</p>
                     <p className="text-sm leading-[21px] text-ink-muted">{serviceLine(business, r)}</p>
                   </div>
